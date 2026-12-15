@@ -1,0 +1,75 @@
+# Example B&B Operations Hub Configuration
+# Copy to config.yaml and customize for your property (do not commit config.yaml).
+
+property:
+  name: "Example B&B"
+  display_name_zh: "範例民宿"
+  slug: "example-bnb"
+  timezone: "Asia/Taipei"
+  checkin_time: "15:00"
+  checkout_time: "11:00"
+  deposit_twd: 3000
+  manager_phone: "0900-000-000"
+  bank_account_hint: "000 00000000000"
+  booking_url: "https://example-bnb.example.com/booking"
+
+buildings:
+  - key: "1館"
+    official_name: "範例一館"
+    style_name: "範例風格一 包棟"
+    address: "範例縣範例鄉範例路一段 10 號"
+    pms_room_config_id: 10001
+    rooms:
+      - type: "雙人房"
+        total: 2
+      - type: "四人房"
+        total: 2
+  - key: "2館"
+    official_name: "範例二館"
+    style_name: "範例風格二 包棟"
+    address: "範例縣範例鄉範例路一段 20 號"
+    pms_room_config_id: 10002
+    rooms:
+      - type: "雙人房"
+        total: 2
+      - type: "四人房"
+        total: 2
+  - key: "3館"
+    official_name: "範例三館"
+    style_name: "範例風格三 大棟"
+    address: "範例縣範例鄉範例路一段 30 號"
+    pms_room_config_id: 10003
+    rooms:
+      - type: "四人房"
+        total: 4
+      - type: "雙人雅房"
+        total: 1
+        optional: true
+  - key: "4館"
+    official_name: "範例四館"
+    style_name: "範例風格四 包棟"
+    address: "範例縣範例鄉範例路一段 40 號"
+    pms_room_config_id: 10004
+    rooms:
+      - type: "雙人房"
+        total: 2
+      - type: "四人房"
+        total: 2
+
+guardrails:
+  require_owner_approval: true
+  fail_closed_when_paused: true
+  max_reply_length: 1500
+  five_red_lines:
+    - "no_unverified_availability_claims"
+    - "no_unauthorized_discounts"
+    - "no_payment_confirmation"
+    - "no_early_door_code_disclosure"
+    - "escalate_refunds_and_disputes"
+
+notifications:
+  mute_info_alerts: false
+  channels:
+    - telegram
+    - ntfy
+    - webhook

@@ -1,0 +1,45 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+config.yaml
+config.json
+!config.example.yaml
+!**/config.example.json
+notify_config.json
+state.json
+*.secret
+*.enc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime data, guest exports, and logs (NEVER commit guest data)
+data/
+backup/
+logs/
+out/
+quarantine/
+evidence/
+media_archive/
+*.sqlite
+*.sqlite3
+*.db
+*.xlsx
+*.xls
+*.csv
+*.log
+*.jsonl
+*.lock
+*.pid
+
+# Tooling caches & dependencies
+node_modules/
+.wrangler/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+coverage/

@@ -1,0 +1,8 @@
+{
+  "worker_base_url": "https://bnb-ops-worker.example.workers.dev",
+  "bridge_token_secret": "env:BNB_BRIDGE_TOKEN",
+  "agent_exe": "/usr/local/bin/your-agent-cli",
+  "knowledge_dir": "../../knowledge",
+  "poll_interval_sec": 20,
+  "agent_timeout_sec": 120
+}

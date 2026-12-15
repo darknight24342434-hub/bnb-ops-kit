@@ -1,0 +1,35 @@
+CREATE TABLE IF NOT EXISTS bookings (
+  order_no TEXT PRIMARY KEY,
+  ordered_at TEXT,
+  checkin_date TEXT,
+  checkout_date TEXT,
+  customer_last_name TEXT,
+  customer_first_name TEXT,
+  room_type_raw TEXT,
+  building TEXT,
+  project_amount REAL,
+  room_revenue REAL,
+  venue_consumption REAL,
+  resale_product REAL,
+  extra_item REAL,
+  other_amount REAL,
+  addon_amount REAL,
+  discount_amount REAL,
+  total_amount REAL,
+  amount_received REAL,
+  amount_unpaid REAL,
+  refund_amount REAL,
+  self_cancel_fee REAL,
+  owlting_fee REAL,
+  source TEXT,
+  ota_order_no TEXT,
+  customer_source TEXT,
+  payment_method TEXT,
+  payment_status TEXT,
+  line_user_id TEXT,
+  imported_at TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_bookings_checkin ON bookings(checkin_date);
+CREATE INDEX IF NOT EXISTS idx_bookings_payment_status ON bookings(payment_status);

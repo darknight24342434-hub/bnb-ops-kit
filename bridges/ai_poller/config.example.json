@@ -1,0 +1,11 @@
+{
+  "engine": "cli",
+  "worker_base_url": "https://bnb-ops-worker.example.workers.dev",
+  "bridge_token_secret": "env:BNB_BRIDGE_TOKEN",
+  "codex_exe": "/usr/local/bin/ai-cli",
+  "codex_home": "/var/lib/bnb-ops/ai-home",
+  "codex_workdir": "/var/lib/bnb-ops/ai-runtime",
+  "codex_model": "example-model",
+  "codex_timeout_sec": 120,
+  "media_archive_dir": "./data/media_archive"
+}
